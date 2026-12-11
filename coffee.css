@@ -1,0 +1,233 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #e8ded5;
+    color: #351b24;
+}
+
+/* Header */
+header {
+    background-color: #e8ded5;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #cbb5ae;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: #722f43;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #351b24;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #a45c70;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 520px;
+
+    background-image: linear-gradient(
+        rgba(35, 12, 20, 0.45),
+        rgba(35, 12, 20, 0.45)
+    ),
+    url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    color: #fff5ef;
+}
+
+.hero-content h2 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.button {
+    background-color: #d8c3bd;
+    color: #722f43;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 3px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #722f43;
+    color: white;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 85px 15%;
+}
+
+.about h2,
+.services h2,
+.hours h2,
+.contact h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+    color: #722f43;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #70545a;
+}
+
+/* Services Section */
+.services {
+    background-color: #d8c3bd;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.menu-card {
+    background-color: #eee5df;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(70, 30, 40, 0.08);
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+}
+
+.menu-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: #722f43;
+}
+
+.menu-card p {
+    line-height: 1.7;
+    color: #70545a;
+}
+
+/* Opening Hours */
+.hours {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hours p {
+    line-height: 2.2;
+    font-size: 17px;
+    color: #70545a;
+}
+
+/* Contact */
+.contact {
+    background-color: #d8c3bd;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact p {
+    margin: 18px;
+    font-size: 17px;
+    color: #70545a;
+}
+
+/* Footer */
+footer {
+    background-color: #351b24;
+    color: #eee5df;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-content h2 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        padding: 55px 8%;
+    }
+
+    .about h2,
+    .services h2,
+    .hours h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+}
