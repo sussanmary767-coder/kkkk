@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
     background-color: #fce4ec;
     font-family: Arial, sans-serif;
@@ -61,4 +62,34 @@ a {
         font-size: 15px;
     }
 
+=======
+body {
+    background-color: #fce4ec;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #ad1457;
+    font-size: 35px;
+}
+
+h2 {
+    color: #880e4f;
+}
+
+p {
+    color: #444444;
+    font-size: 18px;
+}
+
+ul {
+    color: #880e4f;
+    font-size: 18px;
+}
+
+a {
+    color: #c2185b;
+    text-decoration: none;
+>>>>>>> acee63c72dcb29a179eb99605bb94d03966cc831
 }
