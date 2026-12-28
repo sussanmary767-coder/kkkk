@@ -1,95 +1,509 @@
-<<<<<<< HEAD
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #fce4ec;
-    font-family: Arial, sans-serif;
+    background: #F4EFE6;
+    color: #251C19;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Announcement */
+
+.announcement {
+    background: #421923;
+    color: #B49A69;
+    text-align: center;
+    padding: 12px;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* Navigation */
+
+header {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    background: #F4EFE6;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    letter-spacing: 7px;
+    text-align: center;
+    color: #421923;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    position: relative;
+    text-decoration: none;
+    color: #251C19;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #B49A69;
+}
+
+/* Navigation Underline */
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: -6px;
+    left: 0;
+    background: #B49A69;
+    transition: width 0.4s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.cart {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* Hero Section */
+
+.hero {
+    height: 85vh;
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+    url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=2000")
+    center 30% / cover no-repeat;
+
+    animation: heroZoom 18s ease-in-out infinite alternate;
+    overflow: hidden;
+}
+
+@keyframes heroZoom {
+    from {
+        background-size: 100%;
+    }
+
+    to {
+        background-size: 115%;
+    }
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(25, 10, 12, 0.8),
+        rgba(25, 10, 12, 0.15)
+    );
+}
+
+.hero-content {
+    position: relative;
+    color: #F4EFE6;
+    padding-left: 10%;
+    animation: fadeUp 1.5s ease forwards;
+}
+
+.hero-subtitle {
+    color: #C9AC79;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 6vw, 85px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 17px 30px;
+    border: 1px solid #B49A69;
+    color: #F4EFE6;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.4s;
+}
+
+.hero-button:hover {
+    background: #B49A69;
+    color: #251C19;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    right: 7%;
+    color: #F4EFE6;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* Collections */
+
+.collections,
+.products {
+    padding: 110px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading p {
+    color: #A58A61;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.collection-grid,
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.collection-card {
+    height: 480px;
+    position: relative;
+    overflow: hidden;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.collection-card:hover img {
+    transform: scale(1.07);
+}
+
+.card-text {
+    position: absolute;
+    bottom: 35px;
+    left: 25px;
+    color: white;
+}
+
+.card-text h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.card-text a {
+    color: white;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Brand Statement */
+
+.statement {
+    background: #421923;
+    color: #F4EFE6;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.statement > p:first-child {
+    color: #B49A69;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.statement h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.statement-description {
+    margin-top: 25px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    line-height: 2;
+}
+
+/* Products */
+
+.product {
+    overflow: hidden;
     text-align: center;
 }
 
-h1 {
-    color: #ad1457;
-    font-size: 35px;
+.product img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.3, 1);
 }
 
-h2 {
-    color: #880e4f;
+.product:hover img {
+    transform: scale(1.07);
 }
 
-p {
-    color: #444444;
-    font-size: 18px;
+.product h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin-top: 20px;
 }
 
-ul {
-    color: #880e4f;
-    font-size: 18px;
+.product p {
+    margin: 10px;
+    font-size: 13px;
 }
 
-a {
-    color: #c2185b;
-    text-decoration: none;
+.product button {
+    background: #421923;
+    color: #F4EFE6;
+    border: none;
+    padding: 13px 25px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    font-size: 10px;
+    transition: 0.3s;
 }
-.navbar {
+
+.product button:hover {
+    background: #B49A69;
+    color: #251C19;
+}
+
+/* Footer */
+
+footer {
+    background: #251C19;
+    color: #F4EFE6;
+    text-align: center;
+    padding: 75px 20px 30px;
+}
+
+footer h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    letter-spacing: 8px;
+}
+
+footer > p {
+    color: #B49A69;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.footer-links {
     display: flex;
-    justify-content: space-around;
-    align-items: center;
-    background-color: #222;
-    padding: 20px;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
 }
 
-.navbar a {
-    color: white;
+.footer-links a {
+    color: #F4EFE6;
     text-decoration: none;
-    font-size: 18px;
+    font-size: 11px;
 }
+
+.copyright {
+    border-top: 1px solid #57443A;
+    padding-top: 25px;
+}
+
+/* General Animations */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Scroll Reveal Animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(45px);
+    transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 /* Mobile Responsive Design */
 
-@media screen and (max-width: 600px) {
+@media (max-width: 768px) {
 
-    body {
-        padding: 15px;
-    }
-
-    h1 {
-        font-size: 26px;
-    }
-
-    img {
-        max-width: 100%;
+    header {
         height: auto;
+        padding: 25px 15px;
+        flex-direction: column;
+        gap: 20px;
     }
 
-    p {
-        font-size: 15px;
+    .logo {
+        font-size: 30px;
     }
 
-=======
-body {
-    background-color: #fce4ec;
-    font-family: Arial, sans-serif;
-    text-align: center;
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .cart {
+        margin-top: 5px;
+    }
+
+    .hero {
+        height: 75vh;
+        min-height: 450px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-bottom {
+        font-size: 8px;
+    }
+
+    .collections,
+    .products {
+        padding: 70px 6%;
+    }
+
+    .collection-grid,
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .collection-card {
+        height: 420px;
+    }
+
+    .product img {
+        height: 400px;
+    }
+
+    .section-heading h2 {
+        font-size: 38px;
+    }
+
+    .statement {
+        padding: 80px 20px;
+    }
+
+    .statement h2 {
+        font-size: 42px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
 }
 
-h1 {
-    color: #ad1457;
-    font-size: 35px;
-}
+/* Small Phones */
 
-h2 {
-    color: #880e4f;
-}
+@media (max-width: 400px) {
 
-p {
-    color: #444444;
-    font-size: 18px;
-}
+    .hero h1 {
+        font-size: 40px;
+    }
 
-ul {
-    color: #880e4f;
-    font-size: 18px;
-}
+    .hero-subtitle {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
 
-a {
-    color: #c2185b;
-    text-decoration: none;
->>>>>>> acee63c72dcb29a179eb99605bb94d03966cc831
+    .logo {
+        font-size: 27px;
+    }
+
+    .collection-card {
+        height: 350px;
+    }
+
+    .product img {
+        height: 330px;
+    }
+
+    .statement h2 {
+        font-size: 35px;
+    }
+
+    footer h2 {
+        font-size: 35px;
+    }
 }
+```
